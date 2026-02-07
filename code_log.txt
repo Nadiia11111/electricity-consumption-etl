@@ -1,0 +1,10 @@
+ETL Job Started. Initiating ETL process : 2026-Feb-07-14:47:25
+Data extraction complete : 2026-Feb-07-14:47:29
+Initiating Transformation process : 2026-Feb-07-14:47:29
+Data transformation complete : 2026-Feb-07-14:47:29
+Initiating loading to csv process : 2026-Feb-07-14:47:29
+Data saved to CSV file : 2026-Feb-07-14:47:29
+Initiating loading to Database process : 2026-Feb-07-14:47:29
+Data saved to Database : 2026-Feb-07-14:47:29
+Running the query : 2026-Feb-07-14:47:29
+Process Complete. : 2026-Feb-07-14:47:29
